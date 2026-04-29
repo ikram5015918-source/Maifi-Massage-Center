@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Maifi Massage Center - Premium Massage & Spa Services in Lahore. Open 24/7. Relax, Refresh, Rejuvenate with professional massage therapy, deep tissue massage, and relaxation treatments in Garden Town, Lahore.">
+    <meta name="keywords" content="Massage center Lahore, Spa near me, Relaxation massage Lahore, Full body massage, Deep tissue massage Lahore, Maifi Massage Center, 24/7 spa Lahore, Garden Town spa, Barkat Market massage">
+    <meta name="author" content="Maifi Massage Center">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Maifi Massage Center - Premium Spa & Massage Lahore | Open 24/7">
+    <meta property="og:description" content="Relax. Refresh. Rejuvenate. Premium massage and spa services in Lahore. Open 24/7. Book your session now.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <title>Maifi Massage Center | Premium Spa & Relaxation in Lahore – Open 24/7</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com">
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            400: '#d4a853',
+                            500: '#c9a76a',
+                            600: '#b8944f',
+                            700: '#a07d3a',
+                        },
+                        dark: {
+                            900: '#0a0a0a',
+                            800: '#0f0f0f',
+                            700: '#141414',
+                            600: '#1a1a1a',
+                            500: '#1f1f1f',
+                        },
+                        beige: {
+                            100: '#fdf8f0',
+                            200: '#f5ede0',
+                            300: '#ede0cc',
+                            400: '#e0d0b8',
+                            500: '#d4c0a5',
+                        },
+                    },
+                    fontFamily: {
+                        heading: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        body: ['"Inter"', 'system-ui', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.8s ease-out forwards',
+                        'fade-up': 'fadeUp 0.8s ease-out forwards',
+                        'pulse-soft': 'pulseSoft 3s ease-in-out infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'shimmer': 'shimmer 2.5s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        fadeUp: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        pulseSoft: {
+                            '0%, 100%': { opacity: '1' },
+                            '50%': { opacity: '0.7' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '-200% 0' },
+                            '100%': { backgroundPosition: '200% 0' },
+                        },
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        :root {
+            --gold: #c9a76a;
+            --gold-light: #d4b87a;
+            --dark-bg: #0a0a0a;
+            --beige: #f0e6d3;
+        }
+
+        * {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            background-color: #0a0a0a;
+            color: #e0d8cc;
+            overflow-x: hidden;
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f0f0f;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2a2a2a;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #c9a76a;
+        }
+
+        .gold-text {
+            background: linear-gradient(135deg, #d4b87a, #c9a76a, #b8944f);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .gold-border {
+            border: 1px solid rgba(201, 167, 106, 0.3);
+            transition: all 0.4s ease;
+        }
+        .gold-border:hover {
+            border-color: rgba(201, 167, 106, 0.7);
+            box-shadow: 0 0 25px rgba(201, 167, 106, 0.1);
+        }
+
+        .hero-overlay {
+            background: linear-gradient(180deg,
+                    rgba(10, 10, 10, 0.3) 0%,
+                    rgba(10, 10, 10, 0.6) 50%,
+                    rgba(10, 10, 10, 0.9) 100%);
+        }
+
+        .glass-card {
+            background: rgba(20, 20, 20, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(201, 167, 106, 0.15);
+            transition: all 0.4s ease;
+        }
+        .glass-card:hover {
+            border-color: rgba(201, 167, 106, 0.4);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 30px rgba(201, 167, 106, 0.08);
+            transform: translateY(-4px);
+        }
+
+        .btn-shimmer {
+            background: linear-gradient(135deg, #c9a76a 0%, #b8944f 25%, #d4b87a 50%, #b8944f 75%, #c9a76a 100%);
+            background-size: 200% 200%;
+            animation: shimmer 2.5s ease-in-out infinite;
+            color: #0a0a0a;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .btn-shimmer:hover {
+            box-shadow: 0 8px 30px rgba(201, 167, 106, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .fade-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .fade-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .chatbot-container {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            z-index: 9999;
+            font-family: 'Inter', sans-serif;
+        }
+        .chatbot-toggle {
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #c9a76a, #b8944f);
+            color: #0a0a0a;
+            border: none;
+            cursor: pointer;
+            font-size: 24px;
+            box-shadow: 0 8px 30px rgba(201, 167, 106, 0.35);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        .chatbot-toggle:hover {
+            transform: scale(1.08);
+            box-shadow: 0 12px 40px rgba(201, 167, 106, 0.5);
+        }
+        .chatbot-toggle .badge-dot {
+            position: absolute;
+            top: 4px;
+            right: 4px;
+            width: 12px;
+            height: 12px;
+            background: #4ade80;
+            border-radius: 50%;
+            border: 2px solid #0a0a0a;
+            animation: pulseSoft 2s ease-in-out infinite;
+        }
+        .chatbot-window {
+            position: absolute;
+            bottom: 70px;
+            right: 0;
+            width: 350px;
+            max-height: 480px;
+            background: #1a1a1a;
+            border-radius: 18px;
+            border: 1px solid rgba(201, 167, 106, 0.25);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7);
+            display: none;
+            flex-direction: column;
+            overflow: hidden;
+        }
+        .chatbot-window.open {
+            display: flex;
+        }
+        .chatbot-header {
+            background: linear-gradient(135deg, #1f1f1f, #1a1a1a);
+            padding: 16px 18px;
+            border-bottom: 1px solid rgba(201, 167, 106, 0.2);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .chatbot-header .avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #c9a76a, #b8944f);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: #0a0a0a;
+        }
+        .chatbot-messages {
+            flex: 1;
+            padding: 14px;
+            overflow-y: auto;
+            max-height: 280px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .chatbot-messages .msg {
+            padding: 10px 14px;
+            border-radius: 16px;
+            font-size: 13.5px;
+            line-height: 1.5;
+            max-width: 85%;
+            word-wrap: break-word;
+        }
+        .msg.bot {
+            background: rgba(201, 167, 106, 0.1);
+            color: #e0d8cc;
+            align-self: flex-start;
+            border-bottom-left-radius: 4px;
+        }
+        .msg.user {
+            background: rgba(201, 167, 106, 0.2);
+            color: #f0e6d3;
+            align-self: flex-end;
+            border-bottom-right-radius: 4px;
+        }
+        .chatbot-quick-replies {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            padding: 8px 14px 14px;
+        }
+        .chatbot-quick-replies button {
+            background: rgba(201, 167, 106, 0.1);
+            border: 1px solid rgba(201, 167, 106, 0.3);
+            color: #d4b87a;
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+        .chatbot-quick-replies button:hover {
+            background: rgba(201, 167, 106, 0.2);
+            border-color: #c9a76a;
+        }
+        .chatbot-input-row {
+            display: flex;
+            padding: 10px 14px;
+            border-top: 1px solid rgba(201, 167, 106, 0.15);
+            gap: 8px;
+        }
+        .chatbot-input-row input {
+            flex: 1;
+            background: #0f0f0f;
+            border: 1px solid rgba(201, 167, 106, 0.2);
+            color: #e0d8cc;
+            padding: 10px 14px;
+            border-radius: 22px;
+            font-size: 13px;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+        .chatbot-input-row input:focus {
+            border-color: #c9a76a;
+            box-shadow: 0 0 15px rgba(201, 167, 106, 0.1);
+        }
+        .chatbot-input-row button {
+            background: #c9a76a;
+            color: #0a0a0a;
+            border: none;
+            border-radius: 50%;
+            width: 38px;
+            height: 38px;
+            cursor: pointer;
+            font-size: 14px;
+            flex-shrink: 0;
+            transition: all 0.3s ease;
+        }
+        .chatbot-input-row button:hover {
+            background: #d4b87a;
+        }
+
+        .popup-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.75);
+            z-index: 10000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s ease;
+        }
+        .popup-overlay.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        .popup-card {
+            background: #1a1a1a;
+            border: 1px solid rgba(201, 167, 106, 0.35);
+            border-radius: 20px;
+            padding: 32px 28px;
+            max-width: 420px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.8);
+            position: relative;
+            animation: fadeUp 0.5s ease-out;
+        }
+
+        .sticky-call-btn {
+            position: fixed;
+            bottom: 28px;
+            left: 28px;
+            z-index: 9998;
+            background: #1a1a1a;
+            border: 2px solid #c9a76a;
+            color: #c9a76a;
+            padding: 12px 18px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        .sticky-call-btn:hover {
+            background: #c9a76a;
+            color: #0a0a0a;
+            box-shadow: 0 12px 35px rgba(201, 167, 106, 0.4);
+        }
+
+        .badge-247 {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(74, 222, 128, 0.15);
+            border: 1px solid rgba(74, 222, 128, 0.4);
+            color: #4ade80;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            animation: pulseSoft 3s ease-in-out infinite;
+        }
+        .badge-247 .dot {
+            width: 8px;
+            height: 8px;
+            background: #4ade80;
+            border-radius: 50%;
+            animation: pulseSoft 1.5s ease-in-out infinite;
+        }
+
+        @media (max-width: 640px) {
+            .chatbot-window {
+                width: 300px;
+                right: -10px;
+                bottom: 65px;
+                max-height: 400px;
+            }
+            .chatbot-toggle {
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+            }
+            .sticky-call-btn {
+                bottom: 20px;
+                left: 12px;
+                padding: 10px 14px;
+                font-size: 12px;
+                gap: 4px;
+            }
+            .sticky-call-btn span {
+                display: none;
+            }
+            .sticky-call-btn::after {
+                content: 'Call';
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-dark-900 text-beige-200 font-body antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 w-full z-50 bg-dark-900/80 backdrop-blur-xl border-b border-gold-400/10 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 sm:h-18">
+            <a href="#hero" class="flex items-center gap-3 no-underline">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center text-dark-900 font-bold text-lg shadow-lg shadow-gold-400/20">
+                    <i class="fas fa-spa"></i>
+                </div>
+                <span class="font-heading text-xl sm:text-2xl font-semibold gold-text tracking-wide">Maifi</span>
+            </a>
+            <div class="hidden lg:flex items-center gap-7 text-sm font-medium">
+                <a href="#hero" class="text-beige-300 hover:text-gold-400 transition-colors duration-300">Home</a>
+                <a href="#services" class="text-beige-300 hover:text-gold-400 transition-colors duration-300">Services</a>
+                <a href="#atmosphere" class="text-beige-300 hover:text-gold-400 transition-colors duration-300">Atmosphere</a>
+                <a href="#gallery" class="text-beige-300 hover:text-gold-400 transition-colors duration-300">Gallery</a>
+                <a href="#booking" class="text-beige-300 hover:text-gold-400 transition-colors duration-300">Book Now</a>
+                <a href="#reviews" class="text-beige-300 hover:text-gold-400 transition-colors duration-300">Reviews</a>
+                <a href="#contact" class="text-beige-300 hover:text-gold-400 transition-colors duration-300">Contact</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="badge-247 hidden sm:inline-flex">
+                    <span class="dot"></span> Open 24/7
+                </span>
+                <a href="#booking" class="hidden sm:inline-block btn-shimmer px-5 py-2.5 rounded-full text-sm font-semibold no-underline">
+                    Book Now
+                </a>
+                <button id="mobileMenuBtn" class="lg:hidden text-beige-300 text-2xl p-1" aria-label="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="lg:hidden hidden bg-dark-800/95 backdrop-blur-xl border-t border-gold-400/10 px-4 py-4 flex flex-col gap-3 text-sm font-medium">
+            <a href="#hero" class="text-beige-300 hover:text-gold-400 py-2 transition-colors mobile-link">Home</a>
+            <a href="#services" class="text-beige-300 hover:text-gold-400 py-2 transition-colors mobile-link">Services</a>
+            <a href="#atmosphere" class="text-beige-300 hover:text-gold-400 py-2 transition-colors mobile-link">Atmosphere</a>
+            <a href="#gallery" class="text-beige-300 hover:text-gold-400 py-2 transition-colors mobile-link">Gallery</a>
+            <a href="#booking" class="text-beige-300 hover:text-gold-400 py-2 transition-colors mobile-link">Book Now</a>
+            <a href="#reviews" class="text-beige-300 hover:text-gold-400 py-2 transition-colors mobile-link">Reviews</a>
+            <a href="#contact" class="text-beige-300 hover:text-gold-400 py-2 transition-colors mobile-link">Contact</a>
+            <span class="badge-247 inline-flex w-fit mt-2">
+                <span class="dot"></span> Open 24/7
+            </span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1600&q=80"
+            alt="Premium Spa Massage"
+            class="w-full h-full object-cover object-center"
+            loading="eager"
+            onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=1600&q=80';">
+            <div class="hero-overlay absolute inset-0"></div>
+        </div>
+        <div class="relative z-10 text-center px-4 sm:px-6 max-w-4xl mx-auto">
+            <div class="fade-on-scroll">
+                <span class="badge-247 mb-6 inline-flex text-base px-5 py-2.5">
+                    <span class="dot"></span> Open 24 Hours – 7 Days a Week
+                </span>
+            </div>
+            <h1 class="fade-on-scroll font-heading text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-white leading-tight mb-6 tracking-tight">
+                Relax.<br class="sm:hidden"> <span class="gold-text">Refresh.</span><br class="sm:hidden"> Rejuvenate.
+            </h1>
+            <p class="fade-on-scroll text-lg sm:text-xl text-beige-300 mb-8 max-w-2xl mx-auto leading-relaxed">
+                Premium Massage & Spa Services in Lahore<br class="sm:hidden"> — Experience tranquility, comfort, and professional care.
+            </p>
+            <div class="fade-on-scroll flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#booking" class="btn-shimmer px-8 py-4 rounded-full text-lg font-semibold no-underline w-full sm:w-auto text-center shadow-2xl shadow-gold-400/20">
+                    Book Now <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+                <a href="https://wa.me/923089141479?text=Hello%20Maifi%20Massage%20Center!%20I%20would%20like%20to%20book%20a%20session."
+                target="_blank" rel="noopener"
+                class="flex items-center justify-center gap-2 bg-green-600 hover:bg-green-500 text-white px-8 py-4 rounded-full text-lg font-semibold no-underline w-full sm:w-auto text-center transition-all duration-300 shadow-2xl shadow-green-600/20 hover:shadow-green-500/30">
+                <i class="fab fa-whatsapp text-xl"></i> Chat on WhatsApp
+            </a>
+        </div>
+        <div class="fade-on-scroll mt-12 text-beige-400 text-sm animate-float">
+            <i class="fas fa-chevron-down text-2xl block"></i>
+            <span class="text-xs tracking-widest uppercase">Scroll to explore</span>
+        </div>
+    </div>
+</section>
+
+<!-- Trust Section -->
+<section class="py-12 sm:py-16 bg-dark-800 border-y border-gold-400/5">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center">
+        <div class="fade-on-scroll flex items-center justify-center gap-2 mb-4">
+            <span class="text-3xl">⭐</span>
+            <span class="font-heading text-3xl sm:text-4xl font-bold gold-text">5.0 Rating</span>
+            <span class="text-beige-400 text-lg">(5 Reviews)</span>
+        </div>
+        <div class="fade-on-scroll grid grid-cols-1 sm:grid-cols-3 gap-6 mt-8 max-w-3xl mx-auto">
+            <div class="glass-card rounded-2xl p-6 text-center">
+                <i class="fas fa-heart text-gold-400 text-2xl mb-3"></i>
+                <p class="font-semibold text-beige-100">Relaxing Experience</p>
+                <p class="text-beige-400 text-sm mt-1">Pure tranquility</p>
+            </div>
+            <div class="glass-card rounded-2xl p-6 text-center">
+                <i class="fas fa-thumbs-up text-gold-400 text-2xl mb-3"></i>
+                <p class="font-semibold text-beige-100">Highly Recommended</p>
+                <p class="text-beige-400 text-sm mt-1">By our clients</p>
+            </div>
+            <div class="glass-card rounded-2xl p-6 text-center">
+                <i class="fas fa-star text-gold-400 text-2xl mb-3"></i>
+                <p class="font-semibold text-beige-100">Professional Service</p>
+                <p class="text-beige-400 text-sm mt-1">Expert therapists</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="py-16 sm:py-24 bg-dark-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-14">
+            <p class="fade-on-scroll text-gold-400 text-sm tracking-widest uppercase mb-3">Our Services</p>
+            <h2 class="fade-on-scroll font-heading text-4xl sm:text-5xl font-bold text-white mb-4">Premium Massage Treatments</h2>
+            <p class="fade-on-scroll text-beige-400 max-w-xl mx-auto">Tailored therapies designed to melt away stress, ease muscle tension, and restore your inner balance.</p>
+        </div>
+        <!-- Service cards unchanged -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="fade-on-scroll glass-card rounded-2xl p-6 sm:p-7 text-center group">
+                <div class="w-16 h-16 mx-auto mb-5 rounded-full bg-gold-400/10 flex items-center justify-center text-3xl text-gold-400 group-hover:bg-gold-400/20 transition-all duration-400">
+                    <i class="fas fa-spa"></i>
+                </div>
+                <h3 class="font-heading text-xl font-semibold text-white mb-3">Full Body Massage</h3>
+                <p class="text-beige-400 text-sm mb-4 leading-relaxed">Complete relaxation from head to toe. Relieves tension and promotes deep calm.</p>
+                <div class="text-xs text-beige-500 space-y-1 mb-4"><span class="block">⏱ 30min / 60min / 90min</span></div>
+                <p class="gold-text font-semibold text-lg">From PKR 2,500</p>
+            </div>
+            <div class="fade-on-scroll glass-card rounded-2xl p-6 sm:p-7 text-center group">
+                <div class="w-16 h-16 mx-auto mb-5 rounded-full bg-gold-400/10 flex items-center justify-center text-3xl text-gold-400 group-hover:bg-gold-400/20 transition-all duration-400">
+                    <i class="fas fa-hand-holding-heart"></i>
+                </div>
+                <h3 class="font-heading text-xl font-semibold text-white mb-3">Deep Tissue Massage</h3>
+                <p class="text-beige-400 text-sm mb-4 leading-relaxed">Targets deep muscle layers to release chronic tension and knots.</p>
+                <div class="text-xs text-beige-500 space-y-1 mb-4"><span class="block">⏱ 30min / 60min / 90min</span></div>
+                <p class="gold-text font-semibold text-lg">From PKR 3,000</p>
+            </div>
+            <div class="fade-on-scroll glass-card rounded-2xl p-6 sm:p-7 text-center group">
+                <div class="w-16 h-16 mx-auto mb-5 rounded-full bg-gold-400/10 flex items-center justify-center text-3xl text-gold-400 group-hover:bg-gold-400/20 transition-all duration-400">
+                    <i class="fas fa-wind"></i>
+                </div>
+                <h3 class="font-heading text-xl font-semibold text-white mb-3">Relaxation Therapy</h3>
+                <p class="text-beige-400 text-sm mb-4 leading-relaxed">Gentle, flowing strokes that soothe the mind and body into blissful relaxation.</p>
+                <div class="text-xs text-beige-500 space-y-1 mb-4"><span class="block">⏱ 30min / 60min / 90min</span></div>
+                <p class="gold-text font-semibold text-lg">From PKR 2,200</p>
+            </div>
+            <div class="fade-on-scroll glass-card rounded-2xl p-6 sm:p-7 text-center group">
+                <div class="w-16 h-16 mx-auto mb-5 rounded-full bg-gold-400/10 flex items-center justify-center text-3xl text-gold-400 group-hover:bg-gold-400/20 transition-all duration-400">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3 class="font-heading text-xl font-semibold text-white mb-3">Stress Relief Massage</h3>
+                <p class="text-beige-400 text-sm mb-4 leading-relaxed">Focused on releasing mental and physical stress for total peace of mind.</p>
+                <div class="text-xs text-beige-500 space-y-1 mb-4"><span class="block">⏱ 30min / 60min / 90min</span></div>
+                <p class="gold-text font-semibold text-lg">From PKR 2,800</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Atmosphere Section -->
+<section id="atmosphere" class="py-16 sm:py-24 bg-dark-800 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-5">
+        <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=1200&q=60" alt="" class="w-full h-full object-cover">
+    </div>
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <p class="fade-on-scroll text-gold-400 text-sm tracking-widest uppercase mb-3">The Atmosphere</p>
+                <h2 class="fade-on-scroll font-heading text-4xl sm:text-5xl font-bold text-white mb-6">A Sanctuary of <span class="gold-text">Peace</span></h2>
+                <p class="fade-on-scroll text-beige-300 text-lg leading-relaxed mb-4">Step into a world of tranquility. Our center is designed with calming interiors, soft ambient lighting, and soothing aromas to transport you away from the stresses of daily life.</p>
+                <p class="fade-on-scroll text-beige-400 leading-relaxed mb-6">Every detail—from the gentle music to the warm towels—is curated to provide a deeply restorative experience. Whether you're here for 30 minutes or 90, you'll leave feeling renewed.</p>
+                <div class="fade-on-scroll flex flex-wrap gap-3">
+                    <span class="px-4 py-2 bg-gold-400/10 border border-gold-400/20 rounded-full text-sm text-gold-400">🧘 Calm Environment</span>
+                    <span class="px-4 py-2 bg-gold-400/10 border border-gold-400/20 rounded-full text-sm text-gold-400">🕯️ Ambient Lighting</span>
+                    <span class="px-4 py-2 bg-gold-400/10 border border-gold-400/20 rounded-full text-sm text-gold-400">🎵 Soothing Music</span>
+                    <span class="px-4 py-2 bg-gold-400/10 border border-gold-400/20 rounded-full text-sm text-gold-400">🌿 Aromatherapy</span>
+                </div>
+            </div>
+            <div class="fade-on-scroll">
+                <img src="https://images.unsplash.com/photo-1540555700478-4be289fbec6f?w=800&q=80"
+                alt="Spa atmosphere"
+                class="rounded-2xl shadow-2xl gold-border w-full h-auto object-cover"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=800&q=80';">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ GALLERY SECTION (FIXED – broken cards removed) ============ -->
+<section id="gallery" class="py-16 sm:py-24 bg-dark-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-14">
+            <p class="fade-on-scroll text-gold-400 text-sm tracking-widest uppercase mb-3">Gallery</p>
+            <h2 class="fade-on-scroll font-heading text-4xl sm:text-5xl font-bold text-white mb-4">Our Space</h2>
+            <p class="fade-on-scroll text-beige-400 max-w-xl mx-auto">Take a glimpse inside our serene massage center.</p>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+            <!-- Image 1: Provided image (reliable) -->
+            <div class="fade-on-scroll rounded-xl overflow-hidden gold-border aspect-square">
+                <img src="https://iili.io/BiSoncJ.png" alt="Maifi Massage Center" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" onerror="this.parentElement.style.display='none';">
+            </div>
+            <!-- All Unsplash images with onerror to hide the whole card -->
+            <div class="fade-on-scroll rounded-xl overflow-hidden gold-border aspect-square">
+                <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80" alt="Spa room" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" onerror="this.parentElement.style.display='none';">
+            </div>
+            <div class="fade-on-scroll rounded-xl overflow-hidden gold-border aspect-square">
+                <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=600&q=80" alt="Massage therapy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" onerror="this.parentElement.style.display='none';">
+            </div>
+            <div class="fade-on-scroll rounded-xl overflow-hidden gold-border aspect-square">
+                <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=600&q=80" alt="Relaxation spa" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" onerror="this.parentElement.style.display='none';">
+            </div>
+            <div class="fade-on-scroll rounded-xl overflow-hidden gold-border aspect-square">
+                <img src="https://images.unsplash.com/photo-1559599185-bf0ebc64be01?w=600&q=80" alt="Spa candles" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" onerror="this.parentElement.style.display='none';">
+            </div>
+            <div class="fade-on-scroll rounded-xl overflow-hidden gold-border aspect-square">
+                <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80" alt="Massage oils" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" onerror="this.parentElement.style.display='none';">
+            </div>
+            <div class="fade-on-scroll rounded-xl overflow-hidden gold-border aspect-square">
+                <img src="https://images.unsplash.com/photo-1540555700478-4be289fbec6f?w=600&q=80" alt="Spa stones" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" onerror="this.parentElement.style.display='none';">
+            </div>
+            <div class="fade-on-scroll rounded-xl overflow-hidden gold-border aspect-square">
+                <img src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=600&q=80" alt="Towel arrangement" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" onerror="this.parentElement.style.display='none';">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Booking Section -->
+<section id="booking" class="py-16 sm:py-24 bg-dark-800">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-14">
+            <p class="fade-on-scroll text-gold-400 text-sm tracking-widest uppercase mb-3">Reserve Your Session</p>
+            <h2 class="fade-on-scroll font-heading text-4xl sm:text-5xl font-bold text-white mb-4">Book Your <span class="gold-text">Relaxation</span></h2>
+            <p class="fade-on-scroll text-beige-400 max-w-xl mx-auto">Fill in the details below and we'll confirm your booking promptly.</p>
+        </div>
+        <div class="fade-on-scroll glass-card rounded-2xl p-6 sm:p-10">
+            <form id="bookingForm" class="space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                        <label class="block text-beige-300 text-sm font-medium mb-2">Your Name *</label>
+                        <input type="text" id="bookingName" required class="w-full bg-dark-700 border border-gold-400/20 rounded-xl px-4 py-3 text-beige-100 placeholder-beige-500 focus:border-gold-400 focus:outline-none focus:ring-1 focus:ring-gold-400/30 transition-all duration-300" placeholder="Enter your name">
+                    </div>
+                    <div>
+                        <label class="block text-beige-300 text-sm font-medium mb-2">Phone Number *</label>
+                        <input type="tel" id="bookingPhone" required class="w-full bg-dark-700 border border-gold-400/20 rounded-xl px-4 py-3 text-beige-100 placeholder-beige-500 focus:border-gold-400 focus:outline-none focus:ring-1 focus:ring-gold-400/30 transition-all duration-300" placeholder="03XX-XXXXXXX">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-beige-300 text-sm font-medium mb-2">Select Service *</label>
+                    <select id="bookingService" required class="w-full bg-dark-700 border border-gold-400/20 rounded-xl px-4 py-3 text-beige-100 focus:border-gold-400 focus:outline-none focus:ring-1 focus:ring-gold-400/30 transition-all duration-300 appearance-none cursor-pointer">
+                        <option value="" disabled selected>Choose a service...</option>
+                        <option value="Full Body Massage">Full Body Massage</option>
+                        <option value="Deep Tissue Massage">Deep Tissue Massage</option>
+                        <option value="Relaxation Therapy">Relaxation Therapy</option>
+                        <option value="Stress Relief Massage">Stress Relief Massage</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-beige-300 text-sm font-medium mb-2">Preferred Time *</label>
+                    <input type="datetime-local" id="bookingTime" required class="w-full bg-dark-700 border border-gold-400/20 rounded-xl px-4 py-3 text-beige-100 focus:border-gold-400 focus:outline-none focus:ring-1 focus:ring-gold-400/30 transition-all duration-300 cursor-pointer">
+                </div>
+                <button type="submit" class="btn-shimmer w-full py-4 rounded-xl text-lg font-semibold mt-4 flex items-center justify-center gap-2">
+                    <i class="fas fa-calendar-check"></i> Confirm Booking via WhatsApp
+                </button>
+            </form>
+            <p class="text-beige-500 text-xs text-center mt-4">You'll be redirected to WhatsApp to confirm your booking details.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Reviews Section -->
+<section id="reviews" class="py-16 sm:py-24 bg-dark-900">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-14">
+            <p class="fade-on-scroll text-gold-400 text-sm tracking-widest uppercase mb-3">Testimonials</p>
+            <h2 class="fade-on-scroll font-heading text-4xl sm:text-5xl font-bold text-white mb-4">What Our Clients Say</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="fade-on-scroll glass-card rounded-2xl p-7 text-center">
+                <div class="text-gold-400 text-4xl mb-4">❝</div>
+                <p class="text-beige-200 leading-relaxed mb-4 italic">"Relaxation at its finest. The atmosphere is incredibly calming and the service was exceptional. I left feeling completely renewed."</p>
+                <div class="text-gold-400 text-lg">★★★★★</div>
+                <p class="text-beige-400 text-sm mt-2">— A satisfied client</p>
+            </div>
+            <div class="fade-on-scroll glass-card rounded-2xl p-7 text-center">
+                <div class="text-gold-400 text-4xl mb-4">❝</div>
+                <p class="text-beige-200 leading-relaxed mb-4 italic">"Very soothing experience. The deep tissue massage was exactly what I needed. Highly recommended for anyone with muscle tension."</p>
+                <div class="text-gold-400 text-lg">★★★★★</div>
+                <p class="text-beige-400 text-sm mt-2">— Regular visitor</p>
+            </div>
+            <div class="fade-on-scroll glass-card rounded-2xl p-7 text-center">
+                <div class="text-gold-400 text-4xl mb-4">❝</div>
+                <p class="text-beige-200 leading-relaxed mb-4 italic">"One of the best massage centers in the area. Professional therapists, clean environment, and truly relaxing. Will come again!"</p>
+                <div class="text-gold-400 text-lg">★★★★★</div>
+                <p class="text-beige-400 text-sm mt-2">— New client</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-16 sm:py-24 bg-dark-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-14">
+            <p class="fade-on-scroll text-gold-400 text-sm tracking-widest uppercase mb-3">Get In Touch</p>
+            <h2 class="fade-on-scroll font-heading text-4xl sm:text-5xl font-bold text-white mb-4">Visit <span class="gold-text">Us</span></h2>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+            <div class="fade-on-scroll space-y-6">
+                <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 text-xl flex-shrink-0"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <h4 class="font-semibold text-white mb-1">Address</h4>
+                        <p class="text-beige-400 text-sm leading-relaxed">Office no 3, 2nd Floor, Barkat Market, Lahore Center, Commercial Area Garden Town, Lahore, Pakistan</p>
+                        <a href="https://maps.app.goo.gl/so4a4gcnhZz34VKv6" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-gold-400 text-sm mt-2 hover:text-gold-300 transition-colors"><i class="fas fa-directions"></i> Get Directions</a>
+                    </div>
+                </div>
+                <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 text-xl flex-shrink-0"><i class="fas fa-phone-alt"></i></div>
+                    <div>
+                        <h4 class="font-semibold text-white mb-1">Phone</h4>
+                        <a href="tel:+923089141479" class="text-beige-300 hover:text-gold-400 transition-colors text-sm">+92 308 9141479</a>
+                        <br>
+                        <a href="https://wa.me/923089141479" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-green-400 text-sm mt-2 hover:text-green-300 transition-colors"><i class="fab fa-whatsapp"></i> WhatsApp: 03089141479</a>
+                    </div>
+                </div>
+                <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 text-xl flex-shrink-0"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <h4 class="font-semibold text-white mb-1">Email</h4>
+                        <a href="mailto:nishakhan78@gmail.com" class="text-beige-300 hover:text-gold-400 transition-colors text-sm">nishakhan78@gmail.com</a>
+                    </div>
+                </div>
+                <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 text-xl flex-shrink-0"><i class="fas fa-clock"></i></div>
+                    <div>
+                        <h4 class="font-semibold text-white mb-1">Business Hours</h4>
+                        <span class="badge-247 mt-1"><span class="dot"></span> Open 24/7</span>
+                    </div>
+                </div>
+                <div class="glass-card rounded-2xl p-6 flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 text-xl flex-shrink-0"><i class="fab fa-facebook"></i></div>
+                    <div>
+                        <h4 class="font-semibold text-white mb-1">Facebook</h4>
+                        <a href="https://www.facebook.com/p/Mahi-Massage-center-Lahore-100087564303552/" target="_blank" rel="noopener" class="text-beige-300 hover:text-gold-400 transition-colors text-sm">Mahi Massage Center Lahore</a>
+                    </div>
+                </div>
+            </div>
+            <div class="fade-on-scroll lg:col-span-1">
+                <div class="rounded-2xl overflow-hidden gold-border h-64 sm:h-80 lg:h-full min-h-[300px]">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3401.5!2d74.35!3d31.52!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sBarkat%20Market%20Lahore!5e0!3m2!1sen!2s!4v1690000000000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Maifi Massage Center Location"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark-900 border-t border-gold-400/10 py-10 text-center">
+    <div class="max-w-5xl mx-auto px-4">
+        <div class="flex items-center justify-center gap-3 mb-4">
+            <div class="w-9 h-9 rounded-full bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center text-dark-900 font-bold"><i class="fas fa-spa text-sm"></i></div>
+            <span class="font-heading text-xl font-semibold gold-text">Maifi Massage Center</span>
+        </div>
+        <p class="text-beige-500 text-sm mb-3">Premium Massage & Spa Services in Lahore — Open 24/7</p>
+        <div class="flex justify-center gap-5 text-beige-400 text-sm mb-4">
+            <a href="#hero" class="hover:text-gold-400 transition-colors">Home</a>
+            <a href="#services" class="hover:text-gold-400 transition-colors">Services</a>
+            <a href="#booking" class="hover:text-gold-400 transition-colors">Book Now</a>
+            <a href="#contact" class="hover:text-gold-400 transition-colors">Contact</a>
+        </div>
+        <p class="text-beige-600 text-xs">&copy; 2026 Maifi Massage Center. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- Chatbot, Popup, Sticky Button (same as before) -->
+<div class="chatbot-container" id="chatbotContainer">
+    <div class="chatbot-window" id="chatbotWindow">
+        <div class="chatbot-header">
+            <div class="avatar"><i class="fas fa-spa"></i></div>
+            <div>
+                <p class="font-semibold text-white text-sm">Maifi Assistant</p>
+                <p class="text-green-400 text-xs flex items-center gap-1"><span class="w-2 h-2 bg-green-400 rounded-full inline-block"></span> Online 24/7</p>
+            </div>
+            <button class="ml-auto text-beige-500 hover:text-white transition-colors" id="chatbotClose" aria-label="Close chat"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="msg bot">Hello! 👋 Welcome to <strong>Maifi Massage Center</strong>. How can I help you today? We're open <strong>24/7</strong>! 😊</div>
+        </div>
+        <div class="chatbot-quick-replies" id="chatbotQuickReplies">
+            <button onclick="sendQuickReply('What services do you offer?')">Services</button>
+            <button onclick="sendQuickReply('Price?')">Prices</button>
+            <button onclick="sendQuickReply('Location?')">Location</button>
+            <button onclick="sendQuickReply('Open now?')">Hours</button>
+        </div>
+        <div class="chatbot-input-row">
+            <input type="text" id="chatbotInput" placeholder="Type your message..." onkeypress="if(event.key==='Enter')sendMessage()">
+            <button onclick="sendMessage()" aria-label="Send message"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+    <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open chat">
+        <i class="fas fa-comment-dots"></i>
+        <span class="badge-dot"></span>
+    </button>
+</div>
+
+<div class="popup-overlay" id="offerPopup">
+    <div class="popup-card">
+        <button class="absolute top-3 right-4 text-beige-500 hover:text-white text-xl transition-colors" id="closePopup" aria-label="Close popup">&times;</button>
+        <div class="text-5xl mb-4">🎁</div>
+        <h3 class="font-heading text-2xl sm:text-3xl font-bold text-white mb-3">First Visit Special!</h3>
+        <p class="text-beige-300 mb-2">Enjoy an exclusive discount on your very first session with us.</p>
+        <p class="gold-text text-xl font-semibold mb-6">Mention this offer when booking!</p>
+        <a href="https://wa.me/923089141479?text=Hello%20Maifi!%20I%20saw%20your%20first%20visit%20discount%20offer%20and%20I'd%20like%20to%20book." target="_blank" rel="noopener" class="btn-shimmer px-6 py-3 rounded-full font-semibold no-underline inline-flex items-center gap-2 text-lg"><i class="fab fa-whatsapp"></i> Claim on WhatsApp</a>
+    </div>
+</div>
+
+<a href="tel:+923089141479" class="sticky-call-btn" aria-label="Call now"><i class="fas fa-phone-alt"></i> <span>Call Now</span></a>
+
+<script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.fade-on-scroll').forEach(el => observer.observe(el));
+
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+        const icon = mobileMenuBtn.querySelector('i');
+        if (mobileMenu.classList.contains('hidden')) { icon.className = 'fas fa-bars'; }
+        else { icon.className = 'fas fa-times'; }
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+        link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            mobileMenuBtn.querySelector('i').className = 'fas fa-bars';
+        });
+    });
+
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 80) { navbar.classList.add('shadow-2xl'); navbar.style.borderBottomWidth = '1px'; }
+        else { navbar.classList.remove('shadow-2xl'); navbar.style.borderBottomWidth = '0px'; }
+    });
+
+    const chatbotToggle = document.getElementById('chatbotToggle');
+    const chatbotWindow = document.getElementById('chatbotWindow');
+    const chatbotClose = document.getElementById('chatbotClose');
+    const chatbotMessages = document.getElementById('chatbotMessages');
+    const chatbotInput = document.getElementById('chatbotInput');
+    chatbotToggle.addEventListener('click', () => {
+        chatbotWindow.classList.toggle('open');
+        chatbotToggle.querySelector('i').className = chatbotWindow.classList.contains('open') ? 'fas fa-times' : 'fas fa-comment-dots';
+    });
+    chatbotClose.addEventListener('click', () => {
+        chatbotWindow.classList.remove('open');
+        chatbotToggle.querySelector('i').className = 'fas fa-comment-dots';
+    });
+
+    function addMessage(text, sender) {
+        const msgDiv = document.createElement('div');
+        msgDiv.className = 'msg ' + sender;
+        msgDiv.innerHTML = text;
+        chatbotMessages.appendChild(msgDiv);
+        chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+    }
+
+    function getBotResponse(input) {
+        const q = input.toLowerCase().trim();
+        if (q.includes('service') || q.includes('offer') || q.includes('massage') || q.includes('treatment')) return 'We offer <strong>Full Body Massage</strong>, <strong>Deep Tissue Massage</strong>, <strong>Relaxation Therapy</strong>, and <strong>Stress Relief Massage</strong>. Sessions range from 30 to 90 minutes. Would you like to book? 😊';
+        if (q.includes('price') || q.includes('cost') || q.includes('rate') || q.includes('pkr')) return 'Our prices start from <strong>PKR 2,200</strong> for Relaxation Therapy and go up to <strong>PKR 3,000+</strong> for Deep Tissue. Full details are on our Services section above! ✨';
+        if (q.includes('location') || q.includes('address') || q.includes('where') || q.includes('map') || q.includes('direction')) return 'We\'re at <strong>Office no 3, 2nd Floor, Barkat Market, Lahore Center, Garden Town, Lahore</strong>. You can <a href="https://maps.app.goo.gl/so4a4gcnhZz34VKv6" target="_blank" style="color:#c9a76a;">get directions here</a>. 🗺️';
+        if (q.includes('open') || q.includes('hour') || q.includes('24') || q.includes('time') || q.includes('close')) return 'We are <strong>open 24/7</strong>! 🕒 You can visit anytime—day or night. We\'re always ready to welcome you! 😊';
+        if (q.includes('book') || q.includes('appointment') || q.includes('reserve') || q.includes('schedule')) return 'You can book by filling out the form above or <a href="https://wa.me/923089141479?text=Hello%20Maifi!%20I%20want%20to%20book%20a%20session." target="_blank" style="color:#25D366;">clicking here to chat on WhatsApp</a>. 📲';
+        if (q.includes('hi') || q.includes('hello') || q.includes('hey') || q.includes('salam')) return 'Hello! 👋 Welcome to <strong>Maifi Massage Center</strong>. How can I assist you today? We\'re open 24/7! 😊';
+        return 'Thank you for your message! For personalized assistance, please <a href="https://wa.me/923089141479?text=Hello%20Maifi!%20I%20need%20more%20information." target="_blank" style="color:#25D366;">chat with us on WhatsApp</a>. We\'ll respond instantly! 💬';
+    }
+
+    function sendMessage() {
+        const input = chatbotInput.value.trim();
+        if (!input) return;
+        addMessage(input, 'user');
+        chatbotInput.value = '';
+        setTimeout(() => { addMessage(getBotResponse(input), 'bot'); }, 600);
+    }
+    function sendQuickReply(text) {
+        addMessage(text, 'user');
+        setTimeout(() => { addMessage(getBotResponse(text), 'bot'); }, 500);
+    }
+
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const name = document.getElementById('bookingName').value.trim();
+        const phone = document.getElementById('bookingPhone').value.trim();
+        const service = document.getElementById('bookingService').value;
+        const time = document.getElementById('bookingTime').value;
+        if (!name || !phone || !service || !time) { alert('Please fill in all fields before booking.'); return; }
+        const message = encodeURIComponent(`Hello Maifi Massage Center!%0A%0A📋 *Booking Request*%0A👤 Name: ${name}%0A📞 Phone: ${phone}%0A💆 Service: ${service}%0A🕐 Preferred Time: ${time}%0A%0APlease confirm my booking. Thank you!`);
+        window.open(`https://wa.me/923089141479?text=${message}`, '_blank');
+    });
+
+    const offerPopup = document.getElementById('offerPopup');
+    const closePopupBtn = document.getElementById('closePopup');
+    let popupShown = false;
+    setTimeout(() => {
+        if (!popupShown && !sessionStorage.getItem('popupShown')) {
+            offerPopup.classList.add('active');
+            popupShown = true;
+            sessionStorage.setItem('popupShown', 'true');
+        }
+    }, 5000);
+    closePopupBtn.addEventListener('click', () => offerPopup.classList.remove('active'));
+    offerPopup.addEventListener('click', function(e) { if (e.target === offerPopup) offerPopup.classList.remove('active'); });
+
+    const now = new Date();
+    now.setMinutes(now.getMinutes() + 30);
+    const localDatetime = now.toISOString().slice(0, 16);
+    document.getElementById('bookingTime').setAttribute('min', localDatetime);
+    document.getElementById('bookingTime').value = localDatetime;
+
+    window.addEventListener('resize', () => {
+        if (window.innerWidth >= 1024) {
+            mobileMenu.classList.add('hidden');
+            mobileMenuBtn.querySelector('i').className = 'fas fa-bars';
+        }
+    });
+</script>
+</body>
+</html>
